@@ -102,6 +102,12 @@ a { color: inherit; text-decoration: none; }
   font-size: 1.25rem;
   color: var(--color-white);
   letter-spacing: .02em;
+  line-height: 1.15;
+}
+.nav__logo-rnt {
+  display: block;
+  font-size: .7rem;
+  letter-spacing: .06em;
 }
 .nav__right {
   display: flex;
