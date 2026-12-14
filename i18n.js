@@ -28,7 +28,7 @@ window.ChoachiI18n = (function () {
       stat_allinclusive_desc: 'All meals and accommodation included',
 
       exp_label: 'The Experience',
-      exp_title_html: 'Not a checklist of attractions.<br>A coherent journey.',
+      exp_title_html: 'Not a checklist of attractions.<br>It is a journey of discovery.',
       exp_desc: "In two days you'll cross ecological zones that in Europe would take days of travel to experience — from freezing páramo mist to 38-degree geothermal water, from Muisca sacred sites to bonfire dinners under Andean stars.",
       route_map_alt: 'Choachi Wild expedition route map',
 
@@ -39,9 +39,9 @@ window.ChoachiI18n = (function () {
       feature_muisca_title: 'Living Pre-Columbian History',
       feature_muisca_desc: 'Stand at El Guardián Indígena — the Muisca Indigenous Guardian — and at Laguna de Ubaque, a sacred lake connected to the El Dorado legend. This is Colombian prehistory, still alive.',
       feature_food_title: 'Gastronomy as Culture',
-      feature_food_desc: 'Amasijos, arepa de maíz, chocolate at altitude. Bonfire dinner under mountain stars. Traditional Cundiboyacense cooking that connects you to the place.',
+      feature_food_desc: 'Amasijos, arepa de maíz, chocolate at altitude. Bonfire dinner under mountain stars. Traditional "chiguana" cooking that connects you to the place.',
 
-      pullquote_text: '"The water comes straight off the páramo we visited this morning, filtered through volcanic soil for months before emerging here."',
+      pullquote_text: '"The water comes straight off the páramo we visited this morning, filtered through soil for months before emerging here."',
       pullquote_cite: '— At Cascada del Chuscal, RocaBlanca',
 
       itinerary_label: 'The Route',
@@ -57,15 +57,15 @@ window.ChoachiI18n = (function () {
       stop_d1_3_title: 'Peñas de la Bruja',
       stop_d1_3_desc: "The Witches' Rocks viewpoint — panoramic Eastern Cordillera.",
       stop_d1_4_title: 'Mountain Breakfast',
-      stop_d1_4_desc: 'Traditional Cundiboyacense: Amasijos, hot chocolate.',
+      stop_d1_4_desc: 'Traditional "chiguana": Amasijos, hot chocolate and mountain menu.',
       stop_d1_5_title: 'RocaBlanca Expedition',
       stop_d1_5_desc: '3-hour hike through high Andean cloud forest on Private Land. El Guardián Indígena, giant anthuriums, siete cueros trees, Cascada del Chuscal.',
       stop_d1_6_title: 'Local Lunch',
-      stop_d1_6_desc: 'Traditional lunch on a typical restaurant on the road (one of the bests!).',
+      stop_d1_6_desc: 'Traditional lunch on a typical restaurant on the road.',
       stop_d1_7_title: 'Termales Santa Mónica',
       stop_d1_7_desc: 'Natural geothermal springs. Páramo mist in the morning — 38°C water by afternoon.',
       stop_d1_8_title: 'Naranjalia — Overnight Refuge',
-      stop_d1_8_desc: 'Private mountain cabin. Bonfire dinner under the stars. Mountain silence.',
+      stop_d1_8_desc: 'Private mountain cabin. Bonfire dinner under the stars.',
 
       day2_img_alt: 'Day 2 — Sacred Waters & White Villages',
       day2_badge: 'Day 2',
@@ -75,11 +75,11 @@ window.ChoachiI18n = (function () {
       stop_d2_2_title: 'Laguna de Ubaque',
       stop_d2_2_desc: 'Sacred Muisca lake. Site of El Dorado legend. Over 1,000 years of spiritual history.',
       stop_d2_3_title: 'Fómeque',
-      stop_d2_3_desc: '16th-century colonial white village. Coffee, church, daily Andean life — no tourist version.',
+      stop_d2_3_desc: '16th-century colonial white village. Coffee, church, daily Andean life.',
       stop_d2_4_title: 'Río Blanco + Suspension Bridge',
-      stop_d2_4_desc: 'River that originates from The páramo. Optional swim. You stood where this water was born — yesterday morning.',
+      stop_d2_4_desc: 'River that originates from The páramo. You stood where this water was born — yesterday morning.',
       stop_d2_5_title: 'Closing Lunch at local restaurant',
-      stop_d2_5_desc: 'Traditional Cundiboyacense cooking. Then private transfer back to Bogotá.',
+      stop_d2_5_desc: 'Traditional "chiguana" cooking. Then private transfer back to Bogotá.',
 
       dest_label: 'Destinations',
       dest_title_html: 'One ecosystem.<br>Many worlds.',
@@ -141,7 +141,7 @@ window.ChoachiI18n = (function () {
       footer_book_link: 'Book',
       footer_contact_label: 'Contact',
       footer_instagram_aria: 'Instagram',
-      footer_copyright: '© 2026 Choachi Wild. All rights reserved.',
+      footer_copyright: '© 2026 Choachi Wild. All rights reserved. RNT: 293187',
 
       whatsapp_aria: 'Chat on WhatsApp',
 
@@ -172,7 +172,7 @@ window.ChoachiI18n = (function () {
 
       hero_img_alt: 'Paisaje de páramo en los Andes colombianos',
       hero_eyebrow: 'Colombia · Andes · 2 Días / 1 Noche',
-      hero_title_html: 'Donde el Bosque de Niebla<br><em>Toca lo Sagrado</em>',
+      hero_title_html: 'Donde el Bosque de Niebla<br><em>Se encuentra con lo Sagrado</em>',
       hero_subtitle: 'Expediciones privadas por el páramo, tierra ancestral Muisca y aguas termales — a una hora de Bogotá, lejos del turismo masivo.',
       hero_cta_book: 'Reserva tu Expedición',
       hero_cta_discover: 'Descubre la Ruta',
@@ -180,12 +180,12 @@ window.ChoachiI18n = (function () {
 
       stat_altitude_label: 'Sobre el nivel del mar',
       stat_private_label: 'Tierra Privada',
-      stat_private_desc: 'En Roca Blanca, siempre sin multitudes.',
+      stat_private_desc: 'En Roca Blanca, sin multitudes.',
       stat_allinclusive_label: 'Todo incluido',
       stat_allinclusive_desc: 'Todas las comidas y el alojamiento incluidos',
 
       exp_label: 'La Experiencia',
-      exp_title_html: 'No es una lista de atracciones.<br>Es un viaje coherente.',
+      exp_title_html: 'No es una lista de atracciones.<br>Es un viaje de descubrimiento.',
       exp_desc: 'En dos días cruzarás zonas ecológicas que en Europa tomarían días de viaje para experimentar — desde la niebla helada del páramo hasta aguas geotermales de 38 grados, desde sitios sagrados Muiscas hasta cena junto a la fogata bajo las estrellas.',
       route_map_alt: 'Mapa de la ruta de expedición Choachi Wild',
 
@@ -196,9 +196,9 @@ window.ChoachiI18n = (function () {
       feature_muisca_title: 'Historia Precolombina',
       feature_muisca_desc: 'Visita El Guardián Indígena y la Laguna de Ubaque, un lago sagrado ligado a la leyenda de El Dorado. Esta es la prehistoria Colombiana que sigue viva.',
       feature_food_title: 'Cultura gastronómica',
-      feature_food_desc: 'Amasijos, arepa de maíz, chocolate caliente. Cena junto a la fogata bajo las estrellas de la montaña. Cocina tradicional cundiboyacense que te conecta con el territorio.',
+      feature_food_desc: 'Amasijos, arepa de maíz, chocolate caliente. Cena junto a la fogata bajo las estrellas de la montaña. Cocina tradicional chiguana que te conecta con el territorio.',
 
-      pullquote_text: '"El agua viene directamente del páramo que visitamos esta mañana, filtrada por suelo volcánico durante meses antes de emerger aquí."',
+      pullquote_text: '"El agua viene directamente del páramo que visitamos esta mañana, filtrada por el suelo durante meses antes de emerger aquí."',
       pullquote_cite: '— En la Cascada del Chuscal, RocaBlanca',
 
       itinerary_label: 'El recorrido',
@@ -214,7 +214,7 @@ window.ChoachiI18n = (function () {
       stop_d1_3_title: 'Peñas de la Bruja',
       stop_d1_3_desc: 'Mirador de las Peñas de la Bruja — vista panorámica de la Cordillera Oriental.',
       stop_d1_4_title: 'Desayuno de Montaña',
-      stop_d1_4_desc: 'Tradición cundiboyacense: cocina local, chocolate caliente.',
+      stop_d1_4_desc: 'Tradición chiguana: cocina local, chocolate caliente.',
       stop_d1_5_title: 'Expedición RocaBlanca',
       stop_d1_5_desc: 'Caminata de 3 horas por bosque de niebla altoandino en terreno privado. Visita al Guardián Indígena, anturios gigantes, árboles siete cueros, Cascada del Chuscal.',
       stop_d1_6_title: 'Almuerzo Local',
@@ -222,7 +222,7 @@ window.ChoachiI18n = (function () {
       stop_d1_7_title: 'Termales Santa Mónica',
       stop_d1_7_desc: 'Aguas termales naturales. Niebla del páramo en la mañana — agua caliente por la tarde.',
       stop_d1_8_title: 'Naranjalia — Refugio Nocturno',
-      stop_d1_8_desc: 'Cabaña privada de montaña. Cena junto a la fogata bajo las estrellas. Con el silencio de la naturaleza.',
+      stop_d1_8_desc: 'Cabaña privada de montaña. Cena junto a la fogata bajo las estrellas.',
 
       day2_img_alt: 'Día 2 — Laguna Sagrada y recorrido por la montaña',
       day2_badge: 'Día 2',
@@ -232,11 +232,11 @@ window.ChoachiI18n = (function () {
       stop_d2_2_title: 'Laguna de Ubaque',
       stop_d2_2_desc: 'Lago sagrado Muisca. Uno de los sitios de la leyenda de El Dorado. Más de 1.000 años de historia espiritual.',
       stop_d2_3_title: 'Fómeque',
-      stop_d2_3_desc: 'Pueblo colonial blanco del siglo XVI. Café, iglesia, vida andina cotidiana — sin versión turística.',
+      stop_d2_3_desc: 'Pueblo colonial blanco del siglo XVI. Café, iglesia, vida andina cotidiana.',
       stop_d2_4_title: 'Río Blanco + Puente Colgante',
-      stop_d2_4_desc: 'Río que nace en el páramo que visitamos el dia 1. Baño opcional.',
+      stop_d2_4_desc: 'Río que nace en el páramo que visitamos el dia 1.',
       stop_d2_5_title: 'Almuerzo de Cierre en Restaurante Local',
-      stop_d2_5_desc: 'Cocina tradicional cundiboyacense. Luego, traslado privado de regreso a Bogotá.',
+      stop_d2_5_desc: 'Cocina tradicional chiguana. Luego, traslado privado de regreso a Bogotá.',
 
       dest_label: 'Destinos',
       dest_title_html: 'Un ecosistema.<br>Muchos mundos.',
@@ -291,14 +291,14 @@ window.ChoachiI18n = (function () {
       form_message_label: 'Mensaje (opcional)',
       form_message_placeholder: 'Cualquier pregunta, requerimiento especial o contexto sobre tu grupo...',
       book_submit_html: 'Enviar Solicitud<br>(260 EUR / 290 USD) / persona',
-      book_note: 'Responderemos en menos de 24 horas. No se realiza ningún pago en esta etapa.',
+      book_note: 'Responderemos en menos de 24 horas. No se realiza ningún pago en este momento.',
 
       footer_tagline_html: 'Bioexpediciones privadas en los Andes colombianos.<br>A 1 hora de Bogotá.',
       footer_explore_label: 'Explorar',
       footer_book_link: 'Reservar',
       footer_contact_label: 'Contacto',
       footer_instagram_aria: 'Instagram',
-      footer_copyright: '© 2026 Choachi Wild. Todos los derechos reservados.',
+      footer_copyright: '© 2026 Choachi Wild. Todos los derechos reservados. RNT: 293187',
 
       whatsapp_aria: 'Chatear por WhatsApp',
 
