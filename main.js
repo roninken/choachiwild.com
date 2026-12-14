@@ -365,6 +365,16 @@ document.getElementById('bookForm').addEventListener('submit', async (e) => {
     text.innerHTML    = window.ChoachiI18n.t('modal_success_text');
     close.textContent = window.ChoachiI18n.t('modal_close');
     close.className   = 'btn btn--primary modal__close';
+
+    // GA4 key event: enquiry sent (imported into Google Ads as a lead conversion)
+    if (typeof gtag === 'function') {
+      const guests = parseInt(data.guests, 10) || 1;
+      gtag('event', 'generate_lead', {
+        currency: 'EUR',
+        value: 260 * guests
+      });
+    }
+
     form.reset();
   } else {
     title.textContent = window.ChoachiI18n.t('modal_error_title');
